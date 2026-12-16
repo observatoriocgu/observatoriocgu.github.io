@@ -1,9 +1,103 @@
 {
   "fonte": "Portal da Transparência — Cadastro de Servidores Civis (SIAPE)",
   "primeiroMes": "202206",
-  "ultimoMes": "202609",
-  "totalChangeCount": 732,
+  "ultimoMes": "202611",
+  "totalChangeCount": 737,
   "history": [
+    {
+      "mes": "202611",
+      "data": "2026-11-01",
+      "changeCount": 5,
+      "changes": [
+        {
+          "id": "3774899",
+          "nome": "ALEXANDRE PINHEIRO E SILVA",
+          "tipo": "saida",
+          "fromSituacao": "EM EXERCÍCIO",
+          "toSituacao": "SAÍDA SEM ATO IDENTIFICADO",
+          "orgaoDestino": "",
+          "unidade": "Sede/DF",
+          "concurso": "CGU-2021"
+        },
+        {
+          "id": "4104",
+          "nome": "EDUARDO FADIGAS DE SOUZA",
+          "tipo": "saida",
+          "fromSituacao": "EM EXERCÍCIO",
+          "toSituacao": "SAÍDA SEM ATO IDENTIFICADO",
+          "orgaoDestino": "",
+          "unidade": "CGU-Regional/RJ",
+          "concurso": "VETERANO"
+        },
+        {
+          "id": "1618827",
+          "nome": "ESTEMIR ROGELSON DOS SANTOS GOULART",
+          "tipo": "saida",
+          "fromSituacao": "EM EXERCÍCIO",
+          "toSituacao": "SAÍDA SEM ATO IDENTIFICADO",
+          "orgaoDestino": "",
+          "unidade": "CGU-Regional/RS",
+          "concurso": "VETERANO"
+        },
+        {
+          "id": "2897262",
+          "nome": "JOAO TADEU DE CASTRO BATISTA",
+          "tipo": "saida",
+          "fromSituacao": "EM EXERCÍCIO",
+          "toSituacao": "SAÍDA SEM ATO IDENTIFICADO",
+          "orgaoDestino": "",
+          "unidade": "CGU-Regional/ES",
+          "concurso": "VETERANO"
+        },
+        {
+          "id": "1645480",
+          "nome": "RODRIGO RIANELLY DE MACEDO EVANGELISTA",
+          "tipo": "saida",
+          "fromSituacao": "EM EXERCÍCIO",
+          "toSituacao": "SAÍDA SEM ATO IDENTIFICADO",
+          "orgaoDestino": "",
+          "unidade": "Sede/DF",
+          "concurso": "CGU-2021"
+        }
+      ]
+    },
+    {
+      "mes": "202610",
+      "data": "2026-10-01",
+      "changeCount": 3,
+      "changes": [
+        {
+          "id": "1392193",
+          "nome": "EURIPEDES RODRIGUES DE ANDRADE FILHO",
+          "tipo": "saida",
+          "fromSituacao": "EM EXERCÍCIO",
+          "toSituacao": "SAÍDA SEM ATO IDENTIFICADO",
+          "orgaoDestino": "",
+          "unidade": "CGU-Regional/PI",
+          "concurso": "VETERANO"
+        },
+        {
+          "id": "1071644",
+          "nome": "JOSE CARLOS DA FONSECA",
+          "tipo": "saida",
+          "fromSituacao": "EM EXERCÍCIO",
+          "toSituacao": "SAÍDA SEM ATO IDENTIFICADO",
+          "orgaoDestino": "",
+          "unidade": "Sede/DF",
+          "concurso": "VETERANO"
+        },
+        {
+          "id": "2972514",
+          "nome": "WERBETHI VILAR VIANA",
+          "tipo": "saida",
+          "fromSituacao": "EM EXERCÍCIO",
+          "toSituacao": "SAÍDA SEM ATO IDENTIFICADO",
+          "orgaoDestino": "",
+          "unidade": "Não informada",
+          "concurso": "VETERANO"
+        }
+      ]
+    },
     {
       "mes": "202609",
       "data": "2026-09-01",
@@ -279,18 +373,8 @@
     {
       "mes": "202603",
       "data": "2026-03-01",
-      "changeCount": 2,
+      "changeCount": 1,
       "changes": [
-        {
-          "id": "3130462",
-          "nome": "ALEXANDRE CORDEIRO MACEDO",
-          "tipo": "saida",
-          "fromSituacao": "EM EXERCÍCIO",
-          "toSituacao": "EXONERADO",
-          "orgaoDestino": "",
-          "unidade": "Sede/DF",
-          "concurso": "VETERANO"
-        },
         {
           "id": "44828",
           "nome": "GLORIA CRISTINA PAIVA SOUSA RODRIGUES",
@@ -1293,7 +1377,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Não informada",
+          "unidade": "Sede/DF",
           "concurso": "CGU-2021"
         },
         {
@@ -1952,18 +2036,8 @@
     {
       "mes": "202408",
       "data": "2024-08-01",
-      "changeCount": 7,
+      "changeCount": 6,
       "changes": [
-        {
-          "id": "2945750",
-          "nome": "ESTER DE SOUZA LEAL",
-          "tipo": "saida",
-          "fromSituacao": "EM EXERCÍCIO",
-          "toSituacao": "APOSENTADO",
-          "orgaoDestino": "",
-          "unidade": "Sede/DF",
-          "concurso": "VETERANO"
-        },
         {
           "id": "1882777",
           "nome": "MARCO AURELIO DE AGUIAR SANTOS",
@@ -2029,7 +2103,7 @@
     {
       "mes": "202407",
       "data": "2024-07-01",
-      "changeCount": 14,
+      "changeCount": 13,
       "changes": [
         {
           "id": "2526452",
@@ -2039,16 +2113,6 @@
           "toSituacao": "APOSENTADO",
           "orgaoDestino": "",
           "unidade": "Sede/DF",
-          "concurso": "VETERANO"
-        },
-        {
-          "id": "1401625",
-          "nome": "GUSTAVO HENRIQUE DE VASCONCELLOS CAVALCANTI",
-          "tipo": "saida",
-          "fromSituacao": "EM EXERCÍCIO",
-          "toSituacao": "MUDOU DE ÓRGÃO NA CARREIRA",
-          "orgaoDestino": "Poder Executivo Federal",
-          "unidade": "Não informada",
           "concurso": "VETERANO"
         },
         {
@@ -2422,7 +2486,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/SC",
           "concurso": "CGU-2021"
         },
         {
@@ -2736,7 +2800,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/SC",
           "concurso": "CGU-2021"
         }
       ]
@@ -3555,7 +3619,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/MG",
           "concurso": "CGU-2021"
         },
         {
@@ -4581,7 +4645,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/MG",
           "concurso": "CGU-2021"
         },
         {
@@ -4815,7 +4879,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/RJ",
           "concurso": "CGU-2021"
         },
         {
@@ -5055,7 +5119,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/PR",
           "concurso": "CGU-2021"
         },
         {
@@ -5512,7 +5576,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/SE",
           "concurso": "CGU-2021"
         },
         {
@@ -5582,7 +5646,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/PI",
           "concurso": "CGU-2021"
         },
         {
@@ -5812,7 +5876,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/CE",
           "concurso": "CGU-2021"
         },
         {
@@ -6162,7 +6226,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/PI",
           "concurso": "CGU-2021"
         },
         {
@@ -6172,7 +6236,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/PB",
           "concurso": "CGU-2021"
         },
         {
@@ -6252,7 +6316,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Não informada",
+          "unidade": "CGU-Regional/AM",
           "concurso": "CGU-2021"
         },
         {
@@ -6372,7 +6436,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/GO",
           "concurso": "CGU-2021"
         },
         {
@@ -6442,7 +6506,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/MA",
           "concurso": "CGU-2021"
         },
         {
@@ -6482,7 +6546,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/ES",
           "concurso": "CGU-2021"
         },
         {
@@ -7632,7 +7696,7 @@
           "fromSituacao": "",
           "toSituacao": "EM EXERCÍCIO",
           "orgaoDestino": "",
-          "unidade": "Sede/DF",
+          "unidade": "CGU-Regional/PR",
           "concurso": "CGU-2021"
         },
         {
