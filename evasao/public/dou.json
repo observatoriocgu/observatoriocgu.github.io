@@ -2,9 +2,20 @@
   "fonte": "Diário Oficial da União — in.gov.br",
   "cargo": "Auditor Federal de Finanças e Controle",
   "orgao": "Controladoria-Geral da União",
-  "varreduraAte": "2026-12-30",
+  "varreduraAte": "2026-12-31",
   "ultimaCompetenciaSiape": "202611",
   "saidasRecentes": [
+    {
+      "nome": "LEONARDO FREITAS GARCIA FILHO",
+      "tipo": "vacancia",
+      "rotulo": "Vacância (posse em outro cargo)",
+      "dataPublicacao": "2026-12-31",
+      "titulo": "PORTARIA Nº 3.533, DE 30 DE DEZEMBRO DE 2026",
+      "urlDou": "https://www.in.gov.br/web/dou/-/portaria-n-3.533-de-30-de-dezembro-de-2026-753643170",
+      "arquivo": "2026-12-31_vacancia_portaria-n-3-533-de-30-de-dezembro-de-2026-753643170.html",
+      "idServidor": "264923",
+      "jaNoSiape": false
+    },
     {
       "nome": "MARCO ANTONIO RODRIGUES LOUREIRO KUROIVA",
       "tipo": "vacancia",
@@ -270,20 +281,20 @@
       "jaNoSiape": false
     }
   ],
-  "dataMaisRecente": "2026-12-29",
+  "dataMaisRecente": "2026-12-31",
   "tipoMaisRecente": "vacancia",
   "eventos": [
     {
       "tipo": "vacancia",
       "rotulo": "Vacância (posse em outro cargo)",
-      "titulo": "PORTARIA Nº 3.494, DE 28 DE DEZEMBRO DE 2026",
-      "dataPublicacao": "2026-12-29",
+      "titulo": "PORTARIA Nº 3.533, DE 30 DE DEZEMBRO DE 2026",
+      "dataPublicacao": "2026-12-31",
       "secao": "DO2",
-      "edicao": "244",
-      "pagina": "71",
+      "edicao": "246",
+      "pagina": "73",
       "orgao": "Controladoria-Geral da União/Secretaria Executiva/Diretoria de Gestão Corporativa",
-      "urlDou": "https://www.in.gov.br/web/dou/-/portaria-n-3.494-de-28-de-dezembro-de-2026-753039081",
-      "arquivo": "2026-12-29_vacancia_portaria-n-3-494-de-28-de-dezembro-de-2026-753039081.html"
+      "urlDou": "https://www.in.gov.br/web/dou/-/portaria-n-3.533-de-30-de-dezembro-de-2026-753643170",
+      "arquivo": "2026-12-31_vacancia_portaria-n-3-533-de-30-de-dezembro-de-2026-753643170.html"
     },
     {
       "tipo": "aposentadoria",
